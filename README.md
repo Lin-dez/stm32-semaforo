@@ -18,7 +18,7 @@ Semáforo de dos calles con botón peatonal y consola serial (UART) en STM32 (Nu
 - 6 LEDs (2 rojos, 2 amarillos, 2 verdes)
 - 6 resistencias de 330 Ω
 - Protoboard
-- 7 jumpers macho-macho (verificar cantidad según el montaje final)
+- 7 jumpers macho-macho
 
 ## Conexiones
 
@@ -59,7 +59,7 @@ cuando alguien presionó el botón, dura 5 s y enciende el LED de la placa (LD2)
 | Todo rojo | 1 s |
 | Peatón | 5 s |
 
-El ciclo completo predeterminado dura 16 s y cambia si se usa set_time. Si un peatón pidió cruzar, el rojo se alarga 5 s más en esa vuelta.
+El ciclo completo predeterminado dura 16 s y cambia si se usa `set_time`. Si un peatón pidió cruzar, el rojo se alarga 5 s más en esa vuelta.
 
 ## Consola serial
 
